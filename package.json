@@ -17,7 +17,7 @@
     "devDependencies": {
         "@eslint/js": "^10.0.1",
         "eslint": "^10.8.0",
-        "terser": "^5.31.0",
+        "terser": "^5.51.4",
         "typescript": "npm:@typescript/typescript6@^6.0.2",
         "typescript-eslint": "^8.8.1",
         "vite": "^8.0.16"
